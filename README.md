@@ -1,2 +1,8 @@
 # nautilus-scripts
-Collection of nautilus scripts made by me.
+Collection of Nautilus (GNOME file manager) scripts made by me.
+
+# Installation
+
+```bash
+rsync -a scripts/ ~/.local/share/nautilus/scripts/
+```
